@@ -1,0 +1,30 @@
+.navbar{
+width:100%;
+background:black;
+color:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 50px;
+box-sizing:border-box;
+}
+
+.nav-right{
+display:flex;
+gap:30px;
+}
+
+.nav-right a{
+color:white;
+text-decoration:none;
+font-size:17px;
+}
+
+.nav-right a:hover{
+color:yellow;
+}
+
+.nav-left h2{
+margin:0;  
+color: white; 
+}
